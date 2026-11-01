@@ -4,3 +4,7 @@ build/
 __pycache__/
 *.pyc
 .venv/
+*.exe
+*.o
+*.obj
+test_host
